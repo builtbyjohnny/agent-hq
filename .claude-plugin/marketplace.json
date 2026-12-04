@@ -1,0 +1,11 @@
+{
+  "name": "agent-hq",
+  "owner": { "name": "builtbyjohnny" },
+  "plugins": [
+    {
+      "name": "agent-hq",
+      "source": "./agent-hq",
+      "description": "Agent HQ: a live office panel where your agents are superheroes at their desks"
+    }
+  ]
+}
